@@ -1,0 +1,19 @@
+KNN Classification Report
+               precision    recall  f1-score   support
+
+No Eyeglasses       0.93      0.99      0.96      1867
+   Eyeglasses       0.10      0.02      0.04       133
+
+     accuracy                           0.92      2000
+    macro avg       0.52      0.50      0.50      2000
+ weighted avg       0.88      0.92      0.90      2000
+
+Random Forest Classification Report
+               precision    recall  f1-score   support
+
+No Eyeglasses       0.94      0.81      0.87      1867
+   Eyeglasses       0.09      0.26      0.13       133
+
+     accuracy                           0.78      2000
+    macro avg       0.51      0.54      0.50      2000
+ weighted avg       0.88      0.78      0.82      2000

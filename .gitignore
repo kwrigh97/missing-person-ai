@@ -12,6 +12,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Trained models
+models/
 *.pkl
 *.joblib
 
@@ -21,3 +22,6 @@ __pycache__/
 # Windows files
 Thumbs.db
 Desktop.ini
+
+# IDE settings
+.vscode/

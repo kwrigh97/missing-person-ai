@@ -1,0 +1,3 @@
+Model,True Negatives,False Positives,False Negatives,True Positives,Total Errors,False Positive Rate,False Negative Rate
+KNN,1840,27,130,3,157,0.0144617032672737,0.9774436090225563
+Random Forest,1521,346,99,34,445,0.18532404927691484,0.7443609022556391
