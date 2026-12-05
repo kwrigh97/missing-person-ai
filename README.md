@@ -34,5 +34,5 @@ Currently in development.
 
 ## Ethical Considerations
 
-This project is intended for an academic projecct and does not
+This project is intended for an academic project and does not
 identify real individuals or conduct public surveillance.
