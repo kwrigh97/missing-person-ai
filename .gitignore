@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Dataset
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Trained models
+*.pkl
+*.joblib
+
+# Environment variables
+.env
+
+# Windows files
+Thumbs.db
+Desktop.ini
